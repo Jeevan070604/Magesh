@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fantasy World Production</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600;700;900&family=Syne:wght@400;600;700;800&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --deep: #060010;
+    --purple: #7B2CBF;
+    --violet: #9D4EDD;
+    --glow: #C77DFF;
+    --pale: #E0AAFF;
+    --gold: #FFD700;
+    --white: #f5f0ff;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Syne', sans-serif;
+    background: var(--deep);
+    color: var(--white);
+    overflow-x: hidden;
+  }
+
+
+
+  /* Noise Texture */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0.35;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: rgba(6,0,16,0.6);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(157,78,221,0.15);
+  }
+
+  /* Text Logo */
+  .nav-logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    text-decoration: none;
+    gap: 1px;
+  }
+  .nav-logo-top {
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: var(--white);
+    text-shadow: 0 0 20px rgba(199,125,255,0.4);
+    transition: text-shadow 0.3s;
+  }
+  .nav-logo-bottom {
+    font-family: 'Cinzel', serif;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--glow);
+    opacity: 0.8;
+    transition: opacity 0.3s;
+  }
+  .nav-logo:hover .nav-logo-top {
+    text-shadow: 0 0 35px rgba(199,125,255,0.85);
+  }
+  .nav-logo:hover .nav-logo-bottom { opacity: 1; }
+
+  /* Nav right side */
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+  .nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+  .nav-links a {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(245,240,255,0.55);
+    text-decoration: none;
+    transition: color 0.3s;
+    position: relative;
+  }
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px; left: 0;
+    width: 0; height: 1px;
+    background: var(--glow);
+    transition: width 0.3s;
+  }
+  .nav-links a:hover { color: var(--glow); }
+  .nav-links a:hover::after { width: 100%; }
+  .nav-cta {
+    background: var(--purple);
+    color: white !important;
+    padding: 8px 20px;
+    border-radius: 4px;
+    transition: background 0.3s !important;
+  }
+  .nav-cta:hover { background: var(--violet) !important; }
+
+  /* Book Now button — right side, glowing */
+  .nav-book-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, var(--purple), var(--violet));
+    color: #fff !important;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-family: 'Syne', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s;
+    box-shadow: 0 0 20px rgba(123,44,191,0.45);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .nav-book-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 36px rgba(157,78,221,0.7);
+  }
+  .nav-book-btn svg { flex-shrink: 0; }
+
+  /* ── HERO ── */
+  #hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Animated mesh BG */
+  #hero::before {
+    content: '';
+    position: absolute;
+    inset: -50%;
+    background:
+      radial-gradient(ellipse 60% 50% at 20% 40%, rgba(123,44,191,0.4) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 60% at 80% 60%, rgba(157,78,221,0.3) 0%, transparent 60%),
+      radial-gradient(ellipse 40% 40% at 50% 90%, rgba(199,125,255,0.15) 0%, transparent 50%);
+    animation: meshMove 8s ease-in-out infinite alternate;
+  }
+
+  @keyframes meshMove {
+    0%   { transform: translate(0,0) rotate(0deg); }
+    100% { transform: translate(3%, 3%) rotate(2deg); }
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(123,44,191,0.25);
+    border: 1px solid rgba(157,78,221,0.4);
+    padding: 6px 16px;
+    border-radius: 100px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--pale);
+    margin-bottom: 28px;
+    position: relative;
+    z-index: 2;
+    animation: fadeDown 0.8s ease both;
+    white-space: nowrap;
+  }
+  .hero-badge span { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); animation: pulse 1.5s infinite; flex-shrink: 0; }
+
+  @media (max-width: 480px) {
+    .hero-badge {
+      font-size: 8px;
+      letter-spacing: 1.5px;
+      padding: 5px 12px;
+      gap: 6px;
+    }
+  }
+
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.4)} }
+
+  .hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(72px, 14vw, 160px);
+    line-height: 0.9;
+    letter-spacing: 4px;
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 1s ease 0.2s both;
+  }
+
+  .hero-title .line1 { display: block; color: var(--white); }
+  .hero-title .line2 {
+    display: block;
+    -webkit-text-stroke: 1.5px var(--glow);
+    color: transparent;
+    text-shadow: 0 0 40px rgba(199,125,255,0.3);
+  }
+
+  .hero-sub {
+    max-width: 480px;
+    margin: 24px auto 0;
+    font-size: 15px;
+    line-height: 1.8;
+    color: rgba(224,170,255,0.7);
+    font-weight: 400;
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 1s ease 0.4s both;
+  }
+
+  .hero-btns {
+    display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;
+    margin-top: 40px;
+    position: relative; z-index: 2;
+    animation: fadeUp 1s ease 0.6s both;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, var(--purple), var(--violet));
+    color: white;
+    padding: 14px 32px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s;
+    box-shadow: 0 0 30px rgba(123,44,191,0.4);
+  }
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 50px rgba(157,78,221,0.6);
+  }
+
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    color: var(--pale);
+    padding: 14px 32px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid rgba(157,78,221,0.4);
+    transition: all 0.3s;
+  }
+  .btn-outline:hover {
+    background: rgba(157,78,221,0.1);
+    border-color: var(--glow);
+    color: var(--glow);
+    transform: translateY(-3px);
+  }
+
+  /* Scroll indicator */
+  .scroll-indicator {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: rgba(224,170,255,0.4);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    z-index: 2;
+    animation: fadeIn 2s ease 1s both;
+  }
+  .scroll-line {
+    width: 1px; height: 50px;
+    background: linear-gradient(to bottom, rgba(199,125,255,0.6), transparent);
+    animation: scrollDrop 2s ease infinite;
+  }
+  @keyframes scrollDrop {
+    0% { transform: scaleY(0); transform-origin: top; opacity: 0; }
+    50% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+    100% { transform: scaleY(1); transform-origin: bottom; opacity: 0; }
+  }
+
+  /* Stats bar */
+  .stats-bar {
+    background: rgba(157,78,221,0.08);
+    border-top: 1px solid rgba(157,78,221,0.15);
+    border-bottom: 1px solid rgba(157,78,221,0.15);
+    padding: 24px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+  .stat {
+    text-align: center;
+  }
+  .stat-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    color: var(--glow);
+    line-height: 1;
+    text-shadow: 0 0 20px rgba(199,125,255,0.4);
+  }
+  .stat-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(224,170,255,0.5);
+    margin-top: 4px;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-header {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  .section-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--violet);
+    margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(36px, 6vw, 64px);
+    letter-spacing: 2px;
+    line-height: 1;
+    color: var(--white);
+  }
+  .section-title span { color: var(--glow); }
+  .section-line {
+    width: 60px; height: 2px;
+    background: linear-gradient(to right, var(--purple), var(--glow));
+    margin: 16px auto 0;
+    border-radius: 2px;
+  }
+
+
+
+
+
+  /* ── YOUTUBE ── */
+  #youtube { padding: 60px 40px; }
+
+  .yt-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(157,78,221,0.3);
+    box-shadow: 0 0 80px rgba(123,44,191,0.3);
+    aspect-ratio: 16/9;
+    position: relative;
+  }
+
+  .yt-wrapper iframe {
+    width: 100%; height: 100%;
+    border: none;
+  }
+
+  .yt-cta {
+    text-align: center;
+    margin-top: 28px;
+  }
+
+  /* ── SERVICES ── */
+  #services { padding: 80px 30px; }
+
+  .services-row {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 14px;
+    align-items: stretch;
+  }
+
+  .svc-card {
+    background: rgba(157,78,221,0.07);
+    border: 1px solid rgba(157,78,221,0.22);
+    border-radius: 20px;
+    padding: 36px 20px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    cursor: default;
+  }
+
+  .svc-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(to right, var(--purple), var(--glow));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+    border-radius: 0 0 20px 20px;
+  }
+
+  .svc-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(199,125,255,0.45);
+    box-shadow: 0 24px 60px rgba(123,44,191,0.28);
+  }
+
+  .svc-card:hover::after { transform: scaleX(1); }
+
+  .svc-icon {
+    font-size: 40px;
+    line-height: 1;
+    margin-bottom: 18px;
+    filter: drop-shadow(0 0 16px rgba(199,125,255,0.5));
+    position: relative;
+    z-index: 1;
+  }
+
+  .svc-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: var(--white);
+    line-height: 1.15;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .svc-desc {
+    font-size: 12px;
+    line-height: 1.75;
+    color: rgba(224,170,255,0.5);
+    font-weight: 400;
+    flex-grow: 1;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .svc-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(123,44,191,0.3);
+    border: 1px solid rgba(157,78,221,0.4);
+    padding: 5px 14px;
+    border-radius: 100px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--glow);
+    position: relative;
+    z-index: 1;
+    white-space: nowrap;
+    margin-top: auto;
+    cursor: pointer;
+    transition: background 0.3s, border-color 0.3s;
+  }
+
+  .svc-card.dimmed {
+    opacity: 0.15;
+    transform: scale(0.97);
+    pointer-events: none;
+    filter: blur(1px);
+    transition: opacity 0.4s ease, transform 0.4s ease, filter 0.4s ease;
+  }
+
+  .svc-card.active {
+    border-color: rgba(199,125,255,0.6);
+    box-shadow: 0 0 40px rgba(123,44,191,0.45);
+  }
+
+  .services-row.hidden {
+    display: none;
+  }
+
+  /* ── SERVICE EXPAND PANEL ── */
+  .svc-expand-panel {
+    max-width: 1300px;
+    margin: 18px auto 0;
+    background: rgba(123,44,191,0.1);
+    border: 1px solid rgba(157,78,221,0.3);
+    border-radius: 20px;
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transition: max-height 0.5s cubic-bezier(0.4,0,0.2,1), opacity 0.4s ease, padding 0.4s ease;
+    padding: 0 30px;
+  }
+
+  .svc-expand-panel.open {
+    max-height: 500px;
+    opacity: 1;
+    padding: 36px 30px;
+  }
+
+  .expand-inner {
+    display: grid;
+    grid-template-columns: 220px 1px 1fr;
+    gap: 30px;
+    align-items: center;
+  }
+
+  .expand-left {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 200px;
+  }
+
+  .expand-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 32px;
+    letter-spacing: 2px;
+    color: var(--white);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .expand-title span { color: var(--glow); }
+
+  .expand-subtitle {
+    font-size: 12px;
+    color: rgba(224,170,255,0.5);
+    letter-spacing: 1px;
+    line-height: 1.6;
+  }
+
+  .expand-divider {
+    width: 1px;
+    align-self: stretch;
+    background: rgba(157,78,221,0.25);
+    flex-shrink: 0;
+  }
+
+  .expand-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    flex: 1;
+  }
+
+  .expand-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(157,78,221,0.1);
+    border: 1px solid rgba(157,78,221,0.25);
+    border-radius: 12px;
+    padding: 12px 14px;
+    transition: all 0.3s;
+    cursor: default;
+    min-width: 0;
+  }
+
+  .expand-item:hover {
+    background: rgba(157,78,221,0.2);
+    border-color: rgba(199,125,255,0.5);
+    transform: translateY(-2px);
+  }
+
+  .expand-item-icon { font-size: 20px; }
+
+  .expand-header {
+    margin-bottom: 24px;
+  }
+
+  .expand-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, var(--purple), var(--violet));
+    border: none;
+    border-radius: 6px;
+    padding: 10px 22px;
+    font-family: 'Syne', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 0 20px rgba(123,44,191,0.45);
+    white-space: nowrap;
+  }
+
+  .expand-back-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 36px rgba(157,78,221,0.7);
+  }
+
+  .expand-item-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .expand-item-sub {
+    font-size: 10px;
+    color: rgba(224,170,255,0.45);
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* ── CONTACT ── */
+  #contact { padding: 80px 40px; }
+
+  .contact-inner {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .contact-card {
+    background: rgba(157,78,221,0.07);
+    border: 1px solid rgba(157,78,221,0.25);
+    border-radius: 24px;
+    padding: 50px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .contact-card::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(123,44,191,0.3) 0%, transparent 70%);
+  }
+
+  .contact-card::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -60px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(157,78,221,0.2) 0%, transparent 70%);
+  }
+
+  .contact-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--violet);
+    margin-bottom: 12px;
+  }
+
+  .contact-phone {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    color: var(--white);
+    letter-spacing: 4px;
+    text-shadow: 0 0 30px rgba(199,125,255,0.4);
+    display: block;
+    text-decoration: none;
+    transition: color 0.3s;
+    position: relative; z-index: 1;
+  }
+  .contact-phone:hover { color: var(--glow); }
+
+  .contact-divider {
+    width: 100%; height: 1px;
+    background: rgba(157,78,221,0.2);
+    margin: 28px 0;
+    position: relative; z-index: 1;
+  }
+
+  .contact-socials {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    position: relative; z-index: 1;
+  }
+
+  .social-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 32px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s;
+    border: 1px solid rgba(157,78,221,0.3);
+    color: var(--pale);
+    background: rgba(157,78,221,0.1);
+  }
+
+  .social-btn:hover {
+    background: rgba(157,78,221,0.25);
+    border-color: var(--glow);
+    color: var(--glow);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(123,44,191,0.3);
+  }
+
+  .social-btn.insta { --hover: #E1306C; }
+  .social-btn.yt    { --hover: #FF0000; }
+
+  .social-btn.insta:hover { border-color: #E1306C; color: #E1306C; }
+  .social-btn.yt:hover    { border-color: #FF4444; color: #FF4444; }
+
+  /* ── FOOTER ── */
+  footer {
+    border-top: 1px solid rgba(157,78,221,0.15);
+    padding: 28px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .footer-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 3px;
+    color: var(--violet);
+  }
+
+  .footer-text {
+    font-size: 12px;
+    color: rgba(224,170,255,0.35);
+    letter-spacing: 1px;
+  }
+
+  /* ── SERVICE EXPAND PANEL ── */
+  .svc-card { cursor: pointer; }
+  .svc-card.active {
+    border-color: var(--glow);
+    box-shadow: 0 0 40px rgba(199,125,255,0.25);
+    transform: translateY(-6px);
+  }
+  .svc-card.active::after { transform: scaleX(1); }
+
+  .svc-expand-panel {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s cubic-bezier(0.4,0,0.2,1), opacity 0.4s ease, margin-top 0.4s ease;
+    opacity: 0;
+    margin-top: 0;
+  }
+  .svc-expand-panel.open {
+    max-height: 400px;
+    opacity: 1;
+    margin-top: 24px;
+  }
+
+  .expand-inner {
+    background: rgba(123,44,191,0.1);
+    border: 1px solid rgba(157,78,221,0.3);
+    border-radius: 20px;
+    padding: 36px 36px;
+    display: grid;
+    grid-template-columns: 200px 1px 1fr;
+    gap: 30px;
+    align-items: start;
+    box-shadow: 0 0 60px rgba(123,44,191,0.15);
+  }
+
+  .expand-left { display: flex; flex-direction: column; gap: 8px; }
+
+  .expand-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 32px;
+    letter-spacing: 2px;
+    color: var(--white);
+    line-height: 1.1;
+  }
+  .expand-title span { color: var(--glow); }
+
+  .expand-subtitle {
+    font-size: 12px;
+    color: rgba(224,170,255,0.5);
+    letter-spacing: 1px;
+    line-height: 1.6;
+  }
+
+  .expand-divider {
+    background: rgba(157,78,221,0.25);
+    width: 1px;
+    align-self: stretch;
+  }
+
+  .expand-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .expand-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: rgba(157,78,221,0.08);
+    border: 1px solid rgba(157,78,221,0.18);
+    border-radius: 12px;
+    padding: 14px 16px;
+    transition: border-color 0.3s, background 0.3s;
+    animation: fadeUp 0.4s ease both;
+    min-width: 0;
+  }
+  .expand-item:hover {
+    border-color: rgba(199,125,255,0.4);
+    background: rgba(157,78,221,0.14);
+  }
+
+  .expand-item-icon { font-size: 22px; flex-shrink: 0; line-height: 1; margin-top: 2px; }
+
+  .expand-item-text { min-width: 0; }
+
+  .expand-item-name {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--white);
+    margin-bottom: 3px;
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  .expand-item-sub {
+    font-size: 11px;
+    color: rgba(224,170,255,0.5);
+    line-height: 1.4;
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  @media (max-width: 768px) {
+    .expand-inner {
+      grid-template-columns: 1fr;
+      padding: 16px 14px;
+      gap: 12px;
+      border-radius: 14px;
+    }
+    .expand-divider { display: none; }
+    .expand-title { font-size: 20px; }
+    .expand-subtitle { font-size: 11px; }
+    .expand-items { grid-template-columns: 1fr; gap: 8px; }
+    .expand-item {
+      padding: 9px 12px;
+      gap: 10px;
+      border-radius: 10px;
+    }
+    .expand-item-icon { font-size: 18px; }
+    .expand-item-name { font-size: 12px; white-space: normal; }
+    .expand-item-sub { font-size: 10px; white-space: normal; }
+    .expand-header { margin-bottom: 14px; }
+    .expand-back-btn { font-size: 10px; padding: 6px 12px; }
+  }
+
+  /* ── Animations ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── BOOKING SECTION ── */
+  .booking-wrap { max-width: 1000px; margin: 0 auto; }
+
+  .booking-card {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 0;
+    background: rgba(157,78,221,0.06);
+    border: 1px solid rgba(157,78,221,0.22);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 0 80px rgba(123,44,191,0.18);
+  }
+
+  .booking-info {
+    background: linear-gradient(160deg, rgba(123,44,191,0.25) 0%, rgba(6,0,16,0.6) 100%);
+    padding: 48px 40px;
+    border-right: 1px solid rgba(157,78,221,0.18);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .booking-icon { font-size: 44px; margin-bottom: 20px; }
+
+  .booking-tagline {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 32px;
+    line-height: 1.1;
+    letter-spacing: 1px;
+    color: var(--white);
+    margin-bottom: 14px;
+  }
+  .booking-tagline span { color: var(--glow); }
+
+  .booking-desc {
+    font-size: 14px;
+    line-height: 1.8;
+    color: rgba(224,170,255,0.65);
+    margin-bottom: 24px;
+  }
+
+  .booking-perks {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .booking-perks li {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: rgba(224,170,255,0.75);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .booking-perks li span { color: var(--gold); font-size: 10px; }
+
+  /* Form */
+  .booking-form-wrap {
+    padding: 48px 44px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .form-group { display: flex; flex-direction: column; gap: 7px; }
+
+  .form-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--violet);
+  }
+
+  .form-input {
+    background: rgba(157,78,221,0.08);
+    border: 1px solid rgba(157,78,221,0.25);
+    border-radius: 10px;
+    padding: 13px 16px;
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+    color: var(--white);
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    width: 100%;
+  }
+  .form-input::placeholder { color: rgba(224,170,255,0.3); }
+  .form-input:focus {
+    border-color: var(--glow);
+    box-shadow: 0 0 0 3px rgba(199,125,255,0.12);
+  }
+
+  .form-select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%239D4EDD' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    cursor: pointer;
+  }
+  .form-select option { background: #0e0022; color: var(--white); }
+
+  .form-textarea {
+    resize: vertical;
+    min-height: 100px;
+    line-height: 1.6;
+  }
+
+  .form-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, var(--purple), var(--violet));
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 10px;
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 0 30px rgba(123,44,191,0.35);
+    margin-top: 4px;
+  }
+  .form-submit:hover { transform: translateY(-2px); box-shadow: 0 0 50px rgba(157,78,221,0.55); }
+  .form-submit:active { transform: translateY(0); }
+  .form-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+  .form-success {
+    display: none;
+    align-items: center;
+    gap: 10px;
+    background: rgba(100,220,120,0.1);
+    border: 1px solid rgba(100,220,120,0.3);
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #7ef7a0;
+    letter-spacing: 0.5px;
+  }
+  .form-success.show { display: flex; animation: fadeUp 0.5s ease both; }
+
+  /* Mobile */
+  @media (max-width: 768px) {
+    nav { padding: 14px 20px; }
+    .nav-links { display: none; }
+    .nav-logo-top { font-size: 15px; letter-spacing: 4px; }
+    .nav-logo-bottom { font-size: 8px; letter-spacing: 3px; }
+    .nav-book-btn span { display: none; }
+    .nav-book-btn { padding: 9px 14px; font-size: 11px; }
+    #hero { padding-top: 100px; }
+    .stats-bar { gap: 30px; padding: 20px; }
+    #reels { padding: 60px 20px; }
+    #youtube, #services, #contact, #booking { padding: 50px 16px; }
+
+    /* Services — 2 col grid, compact cards */
+    .services-row {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .svc-card {
+      padding: 22px 12px 18px;
+      border-radius: 14px;
+      gap: 0;
+      cursor: pointer;
+    }
+    .svc-icon { font-size: 28px; margin-bottom: 10px; }
+    .svc-name { font-size: 14px; letter-spacing: 1px; margin-bottom: 8px; }
+    .svc-desc { font-size: 10px; line-height: 1.6; margin-bottom: 12px; }
+    .svc-tag { font-size: 8px; padding: 4px 10px; letter-spacing: 1px; }
+
+    /* Expand panel mobile */
+    .svc-expand-panel.open { max-height: 1200px; margin-top: 14px; }
+    .expand-items { grid-template-columns: 1fr; gap: 8px; }
+    .expand-item { padding: 9px 12px; gap: 10px; border-radius: 10px; }
+    .expand-item-icon { font-size: 18px; }
+    .expand-item-name { font-size: 12px; white-space: normal; }
+    .expand-item-sub { font-size: 10px; white-space: normal; }
+
+    .contact-card { padding: 36px 24px; }
+    footer { flex-direction: column; text-align: center; }
+    .booking-card { grid-template-columns: 1fr; }
+    .booking-info { border-right: none; border-bottom: 1px solid rgba(157,78,221,0.18); padding: 36px 24px; }
+    .booking-form-wrap { padding: 32px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <!-- Left: Text Logo -->
+  <a href="#hero" class="nav-logo">
+    <span class="nav-logo-top">Fantasy World</span>
+    <span class="nav-logo-bottom">Production</span>
+  </a>
+
+  <!-- Middle: Nav Links -->
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Right: Book Now button -->
+    <a href="#booking" class="nav-book-btn">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      Book Now
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-badge"><span></span> Creative Media Production</div>
+  <h1 class="hero-title">
+    <span class="line1">Fantasy</span>
+    <span class="line2">World</span>
+  </h1>
+  <p class="hero-sub">Fantasy isn't fiction. It's creation. We bring imagination to life through powerful visuals and cinematic storytelling.</p>
+  <div class="hero-btns">
+    <a href="https://www.instagram.com/fantasyworldproduction" target="_blank" class="btn-primary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      Watch Reels
+    </a>
+    <a href="#contact" class="btn-outline">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.05 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      Book Now
+    </a>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    Scroll
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar reveal">
+  <div class="stat">
+    <div class="stat-number" data-target="500">0</div>
+    <div class="stat-label">Projects Done</div>
+  </div>
+  <div class="stat">
+    <div class="stat-number" data-target="200">0</div>
+    <div class="stat-label">Happy Clients</div>
+  </div>
+  <div class="stat">
+    <div class="stat-number" data-target="50">0</div>
+    <div class="stat-label">Awards Won</div>
+  </div>
+  <div class="stat">
+    <div class="stat-number" data-target="5">0</div>
+    <div class="stat-label">Years Active</div>
+  </div>
+</div>
+
+<!-- REELS -->
+
+<!-- YOUTUBE -->
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-header reveal">
+    <div class="section-tag">// What We Create</div>
+    <h2 class="section-title">Our <span>Services</span></h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="services-row">
+
+    <div class="svc-card reveal" onclick="toggleService(this, 'ads')">
+      <div class="svc-icon">📺</div>
+      <div class="svc-name">Ads</div>
+      <p class="svc-desc">High-impact commercial ads crafted to grab attention and drive results.</p>
+      <span class="svc-tag">Commercial</span>
+    </div>
+
+    <div class="svc-card reveal" onclick="toggleService(this, 'brand')">
+      <div class="svc-icon">🎥</div>
+      <div class="svc-name">Brand Videos</div>
+      <p class="svc-desc">Cinematic brand storytelling that builds identity and connects with your audience.</p>
+      <span class="svc-tag">Branding</span>
+    </div>
+
+    <div class="svc-card reveal" onclick="toggleService(this, 'shortfilm')">
+      <div class="svc-icon">🎞️</div>
+      <div class="svc-name">Short Films</div>
+      <p class="svc-desc">Narrative-driven short films that resonate, inspire, and leave a lasting mark.</p>
+      <span class="svc-tag">Narrative</span>
+    </div>
+
+    <div class="svc-card reveal" onclick="toggleService(this, 'music')">
+      <div class="svc-icon">🎵</div>
+      <div class="svc-name">Music Videos</div>
+      <p class="svc-desc">Visually stunning music videos that amplify your sound and elevate your artistry.</p>
+      <span class="svc-tag">Music</span>
+    </div>
+
+    <div class="svc-card reveal" onclick="toggleService(this, 'vfx')">
+      <div class="svc-icon">✨</div>
+      <div class="svc-name">VFX</div>
+      <p class="svc-desc">Next-level visual effects and color grading that transform raw footage into magic.</p>
+      <span class="svc-tag">Post Production</span>
+    </div>
+
+    <div class="svc-card reveal" onclick="toggleService(this, 'web')">
+      <div class="svc-icon">🌐</div>
+      <div class="svc-name">Website Creation</div>
+      <p class="svc-desc">Stunning, high-performance websites built to showcase your brand and captivate visitors.</p>
+      <span class="svc-tag">Web Design</span>
+    </div>
+
+  </div>
+
+  <!-- EXPAND PANEL -->
+  <div class="svc-expand-panel" id="svcPanel">
+    <div class="expand-header">
+      <button class="expand-back-btn" onclick="closeService()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        Back to Services
+      </button>
+    </div>
+    <div class="expand-inner">
+      <div class="expand-left">
+        <div class="expand-title" id="panelTitle"></div>
+        <div class="expand-subtitle" id="panelSub"></div>
+      </div>
+      <div class="expand-divider"></div>
+      <div class="expand-items" id="panelItems"></div>
+    </div>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header reveal">
+    <div class="section-tag">// Let's Connect</div>
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="contact-inner reveal">
+    <div class="contact-card">
+      <div class="contact-socials">
+        <a href="https://www.instagram.com/fantasyworldproduction" target="_blank" class="social-btn insta">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Instagram
+        </a>
+        <a href="https://www.youtube.com/@fantasyworldoffice" target="_blank" class="social-btn yt">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          YouTube
+        </a>
+        <a href="tel:8015619787" class="btn-primary" style="margin-top:0;padding:12px 28px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.05 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Call Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING SECTION -->
+<section id="booking" style="padding:80px 40px;">
+  <div class="section-header reveal">
+    <div class="section-tag">// Reserve Your Slot</div>
+    <h2 class="section-title">Book a <span>Session</span></h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="booking-wrap reveal">
+    <div class="booking-card">
+      <!-- Left: CTA info -->
+      <div class="booking-info">
+        <div class="booking-icon">🎬</div>
+        <h3 class="booking-tagline">Let's Create Something <span>Extraordinary</span></h3>
+        <p class="booking-desc">Fill in your details and we'll get back to you within 24 hours to confirm your booking.</p>
+        <ul class="booking-perks">
+          <li><span>✦</span> Music Videos</li>
+          <li><span>✦</span> Cinematic Reels</li>
+          <li><span>✦</span> Brand Films</li>
+          <li><span>✦</span> VFX & Color Grading</li>
+        </ul>
+        <a href="tel:8015619787" class="btn-primary" style="margin-top:28px;display:inline-flex;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.05 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Call Directly
+        </a>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="booking-form-wrap">
+        <div class="form-group">
+          <label class="form-label" for="bk-name">Your Name</label>
+          <input class="form-input" id="bk-name" type="text" placeholder="e.g. Rahul Kumar" autocomplete="off">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bk-contact">Phone / WhatsApp</label>
+          <input class="form-input" id="bk-contact" type="tel" placeholder="+91 XXXXX XXXXX" autocomplete="off">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bk-service">Service Type</label>
+          <select class="form-input form-select" id="bk-service">
+            <option value="" disabled selected>Select a service…</option>
+            <option>Music Video</option>
+            <option>Cinematic Reel</option>
+            <option>Short Film</option>
+            <option>Brand Video</option>
+            <option>VFX / Color Grading</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bk-desc">Project Description</label>
+          <textarea class="form-input form-textarea" id="bk-desc" placeholder="Tell us about your vision, location, date, or any other details…"></textarea>
+        </div>
+        <button class="form-submit" id="bookingSubmit" onclick="submitBooking()">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Send via WhatsApp
+        </button>
+        <!-- Success message -->
+        <div class="form-success" id="formSuccess">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+          Sent to WhatsApp! We'll confirm your booking soon.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-text">© 2026 Fantasy World Production · All Rights Reserved</div>
+  <div class="footer-text" style="font-family:'Space Mono',monospace;font-size:10px;color:rgba(157,78,221,0.4)">Fantasy isn't fiction.</div>
+</footer>
+
+<script>
+  // Booking Form
+  function submitBooking() {
+    const name    = document.getElementById('bk-name').value.trim();
+    const contact = document.getElementById('bk-contact').value.trim();
+    const service = document.getElementById('bk-service').value;
+    const desc    = document.getElementById('bk-desc').value.trim();
+    const btn     = document.getElementById('bookingSubmit');
+    const success = document.getElementById('formSuccess');
+
+    // Validate required fields with shake effect
+    if (!name || !contact || !service) {
+      ['bk-name','bk-contact','bk-service'].forEach(id => {
+        const el = document.getElementById(id);
+        if (!el.value.trim()) {
+          el.style.borderColor = '#ff6b8a';
+          el.style.animation = 'shake 0.4s ease';
+          setTimeout(() => {
+            el.style.animation = '';
+            el.style.borderColor = '';
+          }, 800);
+        }
+      });
+      return;
+    }
+
+    btn.disabled = true;
+    btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg> Opening WhatsApp…';
+
+    // ── Build the WhatsApp message ──
+    const now = new Date().toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' });
+    const message =
+`🎬 *NEW BOOKING REQUEST*
+━━━━━━━━━━━━━━━━━━━━
+👤 *Name:* ${name}
+📞 *Contact:* ${contact}
+🎯 *Service:* ${service}
+📝 *Description:* ${desc || 'Not provided'}
+🕐 *Submitted:* ${now}
+━━━━━━━━━━━━━━━━━━━━
+_Sent via Fantasy World Website_`;
+
+    // Your WhatsApp number (country code + number, no + or spaces)
+    const yourNumber = '918015619787';
+    const encoded = encodeURIComponent(message);
+    const waURL = `https://wa.me/${yourNumber}?text=${encoded}`;
+
+    // Open WhatsApp
+    window.open(waURL, '_blank');
+
+    // Show success after short delay
+    setTimeout(() => {
+      btn.style.display = 'none';
+      success.classList.add('show');
+      // Clear the form
+      ['bk-name','bk-contact','bk-desc'].forEach(id => document.getElementById(id).value = '');
+      document.getElementById('bk-service').selectedIndex = 0;
+    }, 800);
+  }
+
+  // Shake animation
+  const shakeStyle = document.createElement('style');
+  shakeStyle.textContent = '@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}';
+  document.head.appendChild(shakeStyle);
+
+  // Service Expand Panel
+  const serviceData = {
+    ads: {
+      title: '<span>Ads</span> We Create',
+      sub: 'From digital to broadcast — we cover it all',
+      items: [
+        { icon: '📱', name: 'Social Media Ads', sub: 'Instagram, Facebook, YouTube' },
+        { icon: '📺', name: 'TV Commercials', sub: 'Broadcast ready production' },
+        { icon: '🎯', name: 'Product Ads', sub: 'Showcase your product' },
+        { icon: '🏪', name: 'Store Promotions', sub: 'In-store & outdoor ads' },
+        { icon: '🎬', name: 'Cinematic Ads', sub: 'High-end film style' },
+        { icon: '⚡', name: 'Reels & Shorts', sub: 'Quick & viral content' },
+      ]
+    },
+    brand: {
+      title: '<span>Brand</span> Videos',
+      sub: 'Tell your story the right way',
+      items: [
+        { icon: '🏢', name: 'Corporate Films', sub: 'Company story & culture' },
+        { icon: '🚀', name: 'Product Launch', sub: 'Launch with impact' },
+        { icon: '👥', name: 'Testimonials', sub: 'Real customer stories' },
+        { icon: '📖', name: 'Brand Story', sub: 'Origin & vision films' },
+        { icon: '🎤', name: 'Event Coverage', sub: 'Live event highlight reels' },
+        { icon: '🌟', name: 'Profile Videos', sub: 'CEO & team spotlights' },
+      ]
+    },
+    shortfilm: {
+      title: '<span>Short</span> Films',
+      sub: 'Narrative storytelling at its finest',
+      items: [
+        { icon: '❤️', name: 'Love', sub: 'Romantic & emotional stories' },
+        { icon: '😂', name: 'Comedy', sub: 'Light-hearted & fun scripts' },
+        { icon: '👻', name: 'Thriller', sub: 'Suspense & edge-of-seat' },
+        { icon: '💡', name: 'Concept Films', sub: 'Abstract & artistic vision' },
+        { icon: '🏆', name: 'Festival Films', sub: 'Award-circuit ready' },
+        { icon: '📽️', name: 'Experimental', sub: 'Push creative boundaries' },
+      ]
+    },
+    music: {
+      title: '<span>Music</span> Videos',
+      sub: 'Visual storytelling for your sound',
+      items: [
+        { icon: '🎼', name: 'Composition', sub: 'Original music composition' },
+        { icon: '🎹', name: 'Background Scores', sub: 'Film & video bg music' },
+        { icon: '🎚️', name: 'Mix & Mastering', sub: 'Professional audio finish' },
+        { icon: '✍️', name: 'Lyrics', sub: 'Creative lyric writing' },
+        { icon: '🎙️', name: 'Dubbing', sub: 'Voice & language dubbing' },
+      ]
+    },
+    vfx: {
+      title: '<span>VFX</span> & Post',
+      sub: 'Transform footage into magic',
+      items: [
+        { icon: '🎨', name: 'Color Grading', sub: 'Cinematic color tone' },
+        { icon: '💥', name: 'Visual Effects', sub: 'CGI & motion graphics' },
+        { icon: '✂️', name: 'Video Editing', sub: 'Precision cut & flow' },
+        { icon: '🔊', name: 'Sound Design', sub: 'Audio mix & mastering' },
+        { icon: '🌀', name: 'Motion Graphics', sub: 'Animated titles & overlays' },
+        { icon: '🖥️', name: '3D Integration', sub: 'Compositing & rendering' },
+      ]
+    },
+    web: {
+      title: '<span>Website</span> Creation',
+      sub: 'Build your digital presence',
+      items: [
+        { icon: '🎨', name: 'UI/UX Design', sub: 'Beautiful user experience' },
+        { icon: '⚙️', name: 'Web Development', sub: 'Fast & functional builds' },
+        { icon: '📱', name: 'Mobile Responsive', sub: 'Works on all devices' },
+        { icon: '🛒', name: 'E-Commerce', sub: 'Online store setup' },
+        { icon: '🔍', name: 'SEO Optimized', sub: 'Rank higher on Google' },
+        { icon: '🔧', name: 'Maintenance', sub: 'Ongoing support & updates' },
+      ]
+    }
+  };
+
+  let activeCard = null;
+  let activeKey = null;
+
+  function closeService() {
+    const panel = document.getElementById('svcPanel');
+    const row = document.querySelector('.services-row');
+    panel.classList.remove('open');
+    setTimeout(() => {
+      row.classList.remove('hidden');
+      if (activeCard) activeCard.classList.remove('active');
+      activeCard = null;
+      activeKey = null;
+    }, 400);
+  }
+
+  function toggleService(card, key) {
+    const panel = document.getElementById('svcPanel');
+    const panelTitle = document.getElementById('panelTitle');
+    const panelSub = document.getElementById('panelSub');
+    const panelItems = document.getElementById('panelItems');
+    const row = document.querySelector('.services-row');
+
+    // Same card clicked again — restore all cards
+    if (activeKey === key) {
+      closeService();
+      return;
+    }
+
+    // Remove active from previous
+    if (activeCard) activeCard.classList.remove('active');
+    activeCard = card;
+    activeKey = key;
+    card.classList.add('active');
+
+    // Fill panel content
+    const data = serviceData[key];
+    panelTitle.innerHTML = data.title;
+    panelSub.textContent = data.sub;
+
+    panelItems.innerHTML = data.items.map(item => `
+      <div class="expand-item">
+        <div class="expand-item-icon">${item.icon}</div>
+        <div class="expand-item-text">
+          <div class="expand-item-name">${item.name}</div>
+          <div class="expand-item-sub">${item.sub}</div>
+        </div>
+      </div>
+    `).join('');
+
+    // Hide all cards, show panel
+    row.classList.add('hidden');
+    panel.classList.add('open');
+
+    setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+  }
+
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Count-up animation
+  function countUp(el) {
+    const target = parseInt(el.dataset.target);
+    let count = 0;
+    const step = Math.ceil(target / 60);
+    const interval = setInterval(() => {
+      count = Math.min(count + step, target);
+      el.textContent = count + '+';
+      if (count >= target) clearInterval(interval);
+    }, 30);
+  }
+
+  const statsIo = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('[data-target]').forEach(countUp);
+        statsIo.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('.stats-bar').forEach(el => statsIo.observe(el));
+</script>
+
+</body>
+</html>
